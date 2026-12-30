@@ -2,7 +2,7 @@ import { MetadataRoute } from 'next'
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'BITFLOW — Software que aguanta',
+    name: 'BITFLOW — Software que soporta',
     short_name: 'BITFLOW',
     description: 'Software, plataformas y consultoría con alcance claro — hechos para producción.',
     start_url: '/',

@@ -21,7 +21,7 @@ export function LandingAbout() {
               <p className="mt-1 text-sm text-teal-700">{t('about.role')}</p>
             </aside>
           </div>
-          <div className="order-1 overflow-hidden bg-slate-200 lg:order-2">
+          <div className="media-frame order-1 lg:order-2">
             <Image
               src={MEDIA.about.team}
               alt={t('about.imageAlt')}

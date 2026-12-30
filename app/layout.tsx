@@ -16,23 +16,23 @@ const syne = Syne({
 })
 
 export const metadata: Metadata = {
-  title: 'BITFLOW — Software y plataformas digitales que aguantan',
+  title: 'BITFLOW — Software a medida, IA y trazabilidad para negocios modernos',
   description:
-    'Desarrollo a medida, plataformas y consultoría con alcance claro. BITFLOW: código mantenible, entregas honestas y sistemas pensados para producción.',
+    'Software a la medida de cada operación. Transformamos empresas y consorcios con IA, trazabilidad y plataformas de gestión — más eficientes, listas para producción.',
   keywords:
-    'desarrollo software, consultoría TI, plataformas gestión, integraciones API, nube AWS Google Cloud, blockchain, BITFLOW, LatAm',
+    'software a medida, inteligencia artificial, trazabilidad, gestión empresarial, consorcios, plataformas, AWS, Google Cloud, blockchain, BITFLOW, LatAm',
   authors: [{ name: 'BITFLOW' }],
   openGraph: {
-    title: 'BITFLOW — Software y plataformas digitales que aguantan',
+    title: 'BITFLOW — Software a medida, IA y trazabilidad',
     description:
-      'Producto digital serio para empresas: software, nube e integraciones — claros, sostenibles y listos para operar.',
+      'Transformamos negocios modernos: software custom, IA, trazabilidad y gestión para empresas, consorcios y operaciones de todo tipo.',
     type: 'website',
     locale: 'es_ES',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'BITFLOW',
-    description: 'Software y plataformas digitales serias para equipos en LatAm.',
+    description: 'Software a medida, IA y trazabilidad para empresas y consorcios en LatAm.',
   },
   robots: {
     index: true,

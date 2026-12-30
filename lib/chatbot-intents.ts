@@ -140,6 +140,34 @@ export const CHAT_INTENTS: { keywords: string[]; answerKey: string }[] = [
   },
   {
     keywords: [
+      'inteligencia artificial',
+      'inteligencia',
+      'ia ',
+      ' ia',
+      'ia,',
+      'gpt',
+      'openai',
+      'machine learning',
+      'ml ',
+      'llm',
+      'artificial intelligence',
+    ],
+    answerKey: 'chatbot.answers.ai',
+  },
+  {
+    keywords: [
+      'trazabilidad',
+      'trazable',
+      'cadena de custodia',
+      'lote',
+      'origin',
+      'traceability',
+      'trace',
+    ],
+    answerKey: 'chatbot.answers.trace',
+  },
+  {
+    keywords: [
       'desarrollo software',
       'software a medida',
       'aplicacion',
@@ -152,7 +180,18 @@ export const CHAT_INTENTS: { keywords: string[]; answerKey: string }[] = [
     answerKey: 'chatbot.answers.software',
   },
   {
-    keywords: ['plataforma gestion', 'automatiz', 'erp', 'inventario', 'management platform'],
+    keywords: [
+      'plataforma gestion',
+      'automatiz',
+      'erp',
+      'inventario',
+      'management platform',
+      'consorcio',
+      'consorcios',
+      'gestion empresarial',
+      'gestión empresarial',
+      'empresa y consorcio',
+    ],
     answerKey: 'chatbot.answers.platforms',
   },
   {

@@ -16,16 +16,23 @@
   },
   "hero": {
     "eyebrow": "BITFLOW",
-    "title": "Software that holds up",
+    "title": "Software that supports",
     "titleAccent": "when your operation can't stop",
-    "description": "Custom development, platforms, and consulting with clear scope: systems your team can run and maintain, built for production — not demos that fall apart at month-end or when you need them most.",
+    "description": "We build the system your operation actually needs: AI, traceability, and management platforms for companies, consortia, and businesses of every kind — production-ready, not Friday demos.",
     "ctaPrimary": "Let's talk",
-    "ctaSecondary": "See services"
+    "ctaSecondary": "See our work",
+    "pillarsAria": "What we ship",
+    "pillars": ["Custom software", "AI", "Traceability", "Enterprise ops"],
+    "stats": [
+      { "value": "Custom-built", "label": "Every operation gets its own system" },
+      { "value": "AI · traceability", "label": "Modern businesses, run tighter" },
+      { "value": "Companies & consortia", "label": "End-to-end management products" }
+    ]
   },
   "story": {
     "eyebrow": "Our story",
     "title": "We got tired of the same script: big promises, deliveries that fall apart.",
-    "lead": "BITFLOW is for teams that need a digital partner they can sleep on: original, explainable, useful work. If your business runs on software, you deserve better than dressed-up templates and endless patches.",
+    "lead": "BITFLOW is for teams that need a digital partner they can sleep on: custom software, AI, and traceability you can actually run. If your business runs on software, you deserve better than dressed-up templates and endless patches.",
     "chapters": [
       {
         "title": "Your ops aren't a cheap experiment lab",
@@ -51,20 +58,30 @@
   },
   "services": {
     "title": "What we do",
-    "subtitle": "One focus: real digital product — from the first chat to evolutionary support.",
+    "subtitle": "Software tailored to each need — plus everything a modern business uses to run faster, with less friction.",
     "engineering": {
-      "title": "Software engineering — no shortcuts, no empty promises",
-      "intro": "We don't ship fragile throwaways or promise what we can't sustain. Clear standards: understandable design, testing where it matters, controlled tech debt, and clean IP — what we build is yours, not disguised copy-paste.",
+      "title": "Built to fit. No shortcuts. No empty promises.",
+      "intro": "We transform real operations: companies, consortia, and businesses of every kind. Software follows your process — not a generic template. What we build is yours: clean IP, controlled debt, ready for Monday.",
       "points": [
-        "We solve real pain: less operational friction, faster processes, more predictable ops.",
-        "Maintainable, documented code so your team or ours can evolve the product without fear.",
-        "Straight talk on scope, risk, and cost — we won't sell you features you won't use just to inflate the invoice."
+        "More efficiency: less manual work, shorter processes, more predictable ops.",
+        "AI and traceability where they pay off — recommendations, automation, and an auditable chain of custody.",
+        "Management products for the whole company: sites, partners, portfolio, inventory, and reporting in one thread."
       ]
     },
     "software": {
-      "title": "Software development",
-      "description": "Custom web apps and backends, integrations, and ongoing evolution — built to last, not to go stale in a few months.",
+      "title": "Custom software",
+      "description": "Apps and backends designed around your operation: integrations, business rules, and ongoing evolution — not a package that forces you to work backwards.",
       "imageAlt": "Code and collaborative software development"
+    },
+    "ai": {
+      "title": "AI transformation",
+      "description": "Models, assistants, and automation inside the daily flow: less rework, faster calls, the same team ships more.",
+      "imageAlt": "Artificial intelligence applied to operations"
+    },
+    "trace": {
+      "title": "Traceability",
+      "description": "Origin, lots, movements, and evidence for buyers, audits, and the plant — from field or warehouse to dispatch.",
+      "imageAlt": "Supply chain and lot traceability"
     },
     "consulting": {
       "title": "Solution consulting",
@@ -72,8 +89,8 @@
       "imageAlt": "Consulting session and planning"
     },
     "platforms": {
-      "title": "Management platforms",
-      "description": "Automation and dashboards that tidy up your ops: less manual work, better traceability, sharper decisions with the same team.",
+      "title": "Company & consortium ops",
+      "description": "Platforms to run businesses of every kind: multi-site, partners, portfolio, inventory, reporting, and control — one console, not ten spreadsheets.",
       "imageAlt": "Business dashboard and analytics"
     }
   },
@@ -193,22 +210,40 @@
     "subtitle": "Straight feedback from teams who've worked with us.",
     "items": [
       {
-        "quote": "We needed out of spreadsheet chaos. In weeks we had a usable first version, and they stayed with us through deploy.",
-        "name": "Mariana Ortega",
-        "role": "Head of operations",
-        "company": "Andean Distribution"
+        "quote": "We needed a partner that would build to fit — not a generic package. Milestone deliveries, and code our team can actually maintain.",
+        "name": "Carlos Solórzano",
+        "role": "CEO",
+        "company": "Omega APPS"
       },
       {
-        "quote": "Consulting helped us prioritize without blowing the budget. Clear docs and short meetings — to the point.",
-        "name": "Andrés Morales",
-        "role": "CTO",
-        "company": "BridgePay Latam"
+        "quote": "We went from running on instinct to a system you can explain. BITFLOW stayed through deploy — they didn't vanish after the demo.",
+        "name": "Miguel Jaramillo",
+        "role": "CEO",
+        "company": "Marea Alta"
       },
       {
-        "quote": "They wired a tough legacy without stopping ops. Milestone deliveries we could actually review.",
-        "name": "Roberto Silva",
-        "role": "Head of systems",
-        "company": "Urban Logistics South"
+        "quote": "The academic platform unified campus and online. Less load on admin, one channel for families and faculty.",
+        "name": "Omar Paz",
+        "role": "CEO",
+        "company": "Alce College"
+      },
+      {
+        "quote": "Routing, proof of delivery, same-day ops. Fewer status disputes and a dashboard leadership actually uses.",
+        "name": "José Vélez",
+        "role": "CEO",
+        "company": "Ruta593"
+      },
+      {
+        "quote": "Inventory and sales left the spreadsheets. Faster closes and a real picture of stock at every point of sale.",
+        "name": "Andrés Cabal",
+        "role": "CEO",
+        "company": "Vainilla Premium"
+      },
+      {
+        "quote": "At BitFactura and Mediflow we needed invoicing and clinical flow without stopping ops. They wired the hard parts and documented for the day after.",
+        "name": "Hugo Crespo",
+        "role": "CEO",
+        "company": "BitFactura & Mediflow"
       }
     ]
   },
@@ -230,23 +265,23 @@
   },
   "about": {
     "title": "About BITFLOW",
-    "description": "A team focused on serious digital product: code you can read, run, and evolve.",
-    "paragraph1": "BITFLOW partners with companies and teams that need engineering aligned to the business — from architecture and cloud down to the front-end details your users touch every day.",
-    "paragraph2": "We work with SMBs, scale-ups, and IT teams modernizing without betting on fragile solutions or getting locked into an opaque vendor.",
+    "description": "We build custom software and management products so companies, consortia, and operations of every kind run more efficiently.",
+    "paragraph1": "BITFLOW transforms modern businesses: AI where it pays, traceability when you have to prove origin, and management platforms when Excel no longer holds. From architecture down to what your team touches every day.",
+    "paragraph2": "We work with SMBs, consortia, scale-ups, and IT teams modernizing without fragile templates or an opaque vendor.",
     "highlight": "Eng. Darío Vélez Román, Ms.",
     "role": "CEO & founder",
     "imageAlt": "Team collaborating on a technology project"
   },
   "cta": {
-    "title": "Got a project or a technical pain?",
-    "description": "Tell us where you are and we'll reply with concrete next steps — no runaround.",
+    "title": "Want a system built around your operation?",
+    "description": "AI, traceability, or company and consortium ops — tell us the pain and we reply with concrete next steps.",
     "button": "Go to contact"
   },
   "faq": {
     "title": "FAQ",
     "q1": {
       "question": "Do you only work with big companies?",
-      "answer": "Nope. We also work with SMBs and mid-sized teams. What matters is real impact and a quality bar we can actually commit to."
+      "answer": "Nope. Companies, consortia, SMBs, and mid-sized teams. What matters is real impact and a quality bar we can actually commit to."
     },
     "q2": {
       "question": "How do you quote a software project?",
@@ -272,9 +307,11 @@
     "phonePlaceholder": "Optional",
     "service": "Type of inquiry",
     "servicePlaceholder": "Pick an option",
-    "serviceSoftware": "Software development",
+    "serviceSoftware": "Custom software",
+    "serviceAi": "AI transformation",
+    "serviceTrace": "Traceability",
     "serviceConsulting": "Consulting",
-    "servicePlatforms": "Management platforms",
+    "servicePlatforms": "Company & consortium ops",
     "serviceIntegrations": "Integrations, APIs & legacy",
     "serviceOther": "Other / multiple",
     "message": "Message",
@@ -289,78 +326,137 @@
     "error": "We couldn't send your message. Try again or reach us on WhatsApp."
   },
   "projects": {
-    "title": "Projects built with BITFLOW",
-    "subtitle": "Products and platforms we took from requirements to production: context, stack, client need, and outcome.",
+    "title": "Work in production",
+    "subtitle": "Every product below shipped with a real stack, a real operator, and a result you can measure — filter by sector.",
+    "filterAll": "All",
+    "filterAria": "Filter projects by sector",
+    "sectors": {
+      "agro": "Agro & export",
+      "education": "Education",
+      "sports": "Sports",
+      "health": "Health",
+      "events": "Events",
+      "enterprise": "Companies & consortia",
+      "ai": "AI & culture",
+      "comms": "Messaging",
+      "retail": "Retail",
+      "logistics": "Logistics"
+    },
     "labels": {
       "summary": "What it is",
       "need": "What the client needed",
-      "tech": "Technology",
+      "tech": "Technologies",
       "outcome": "What we achieved"
     },
-    "pipeline": "More projects in the pipeline — if what you need looks like this, let's talk.",
+    "pipeline": "More products in the pipeline — if yours looks like this, or nothing like this, let's talk.",
     "items": [
       {
-        "title": "Shrimp harvest management & traceability platform",
-        "summary": "System to record batches, process stages, and movements from harvest through dispatch, with auditable traceability for export and compliance.",
-        "need": "Get off scattered spreadsheets; one digital flow and prove origin and chain of custody for buyers and audits.",
-        "tech": "Web app and API on Node.js/NestJS, PostgreSQL, document storage, reports and dashboards; cloud deploy with backups and roles per plant or site.",
-        "outcome": "Near–real-time visibility of inventory by batch, fewer traceability errors, and faster answers to customers and certifications."
+        "title": "Shrimp harvest & export traceability",
+        "summary": "Batches, process stages, and custody from harvest to dispatch — auditable for buyers and export compliance.",
+        "need": "Leave scattered spreadsheets; prove origin and chain of custody in one digital flow.",
+        "tech": "Web app and API on Node.js/NestJS, PostgreSQL, document storage, plant-level roles, cloud backups.",
+        "stack": "NestJS · Node.js · PostgreSQL · AWS · dashboards · document storage",
+        "outcome": "Near–real-time inventory by batch, fewer traceability errors, faster answers to certifications.",
+        "imageAlt": "Coastal waters representing aquaculture and shrimp harvest"
       },
       {
-        "title": "Educational management platform for in-person and online classes",
-        "summary": "Unified academic environment: materials, attendance, grades, and communication across faculty, students, and administration.",
-        "need": "Run in-person and remote without duplicating tools; cut admin load and give families and students clarity.",
-        "tech": "React/Next.js frontend, modular backend, relational database, notifications (email/push as designed), integrated or linked video, roles and permissions by campus.",
-        "outcome": "One channel for official notices, cleaner performance tracking, and less friction in enrollment and day-to-day."
+        "title": "In-person + online academic platform",
+        "summary": "Materials, attendance, grades, and comms for faculty, students, and administration in one environment.",
+        "need": "Run campus and remote without duplicating tools; cut admin load.",
+        "tech": "React/Next.js, modular backend, relational DB, email/push, video, campus roles.",
+        "stack": "Next.js · React · NestJS · PostgreSQL · FCM · video",
+        "outcome": "One official channel, cleaner performance tracking, less friction on enrollment day.",
+        "imageAlt": "Classroom and academic learning environment"
       },
       {
-        "title": "Sports event timing platform",
-        "summary": "App to capture times per participant or team, live rankings, and publishing results during the competition.",
-        "need": "Leave paper or shared-sheet timing behind; fewer disputes and delays when posting official results.",
-        "tech": "Responsive web app and high-throughput API, duplicate protection, panel for judges or officials, optional reader integration or manual entry.",
-        "outcome": "More reliable, faster results, less repetitive work for staff, and a better experience for athletes and spectators."
+        "title": "Live sports event timing",
+        "summary": "Capture times per athlete or team, live rankings, and official results while the competition is still on.",
+        "need": "Stop paper and shared-sheet timing; fewer disputes when posting results.",
+        "tech": "Responsive web app, high-throughput API, anti-duplicate rules, judges panel, optional readers.",
+        "stack": "React · Node.js · WebSockets · PostgreSQL · TypeScript",
+        "outcome": "Faster official results, less staff grind, better experience for athletes and crowd.",
+        "imageAlt": "Athletes competing in a timed sports event"
       },
       {
-        "title": "Patient & medical appointment management platform",
-        "summary": "Medical scheduling, concise history, reminders, and front-desk flow for clinics or outpatient networks.",
-        "need": "Cut no-shows, prevent double-booking, and organize patient info beyond paper.",
-        "tech": "Vue or React depending on project, backend with appointment rules, WhatsApp or other reminder channels, access patterns aligned with sensitive data.",
-        "outcome": "A fuller schedule without clashes, fewer absences, and reception with context before the visit."
+        "title": "Clinic appointments & patient flow",
+        "summary": "Scheduling, concise history, reminders, and reception flow for clinics and outpatient networks.",
+        "need": "Cut no-shows, stop double-booking, get off paper charts.",
+        "tech": "Vue or React, appointment rules, WhatsApp reminders, access patterns for sensitive data.",
+        "stack": "Vue 3 · Laravel · MySQL · Redis · WhatsApp API · WebRTC",
+        "outcome": "Fuller calendars without clashes; reception sees context before the visit.",
+        "imageAlt": "Healthcare clinic and medical care"
       },
       {
-        "title": "Events platform",
-        "summary": "Registration, payment or confirmation, badges, and communications for conferences, fairs, or corporate programs.",
-        "need": "Centralize attendees, capacity, and comms; avoid email threads and spreadsheets that go stale within hours.",
-        "tech": "Public portal + admin console, payment gateway when needed, lists and exports, automated notifications.",
-        "outcome": "More predictable event ops, fewer rework cycles, and a smoother experience for attendees and organizers."
+        "title": "Events, registration & badges",
+        "summary": "Sign-ups, payments or confirmations, credentials, and comms for conferences, fairs, and corporate programs.",
+        "need": "Centralize attendees and capacity; kill lists that go stale in hours.",
+        "tech": "Public portal, admin console, payment gateway, exports, automated notices.",
+        "stack": "Next.js · Node.js · PostgreSQL · payment gateway · email",
+        "outcome": "Predictable event ops, fewer rework cycles, smoother day-of for attendees.",
+        "imageAlt": "Conference hall and live event audience"
       },
       {
-        "title": "AI-powered app — Manabí gastronomy recommendations",
-        "summary": "Mobile or web experience suggesting dishes, routes, or venues by preference, context, and regional culinary heritage.",
-        "need": "Personalized discovery without hand-curating everything; connect tourism/culture with structured data and a real local voice.",
-        "tech": "React Native or PWA client, recommendation services and business rules, AI models or APIs as designed, curated content in a database.",
-        "outcome": "Users find options that fit their profile faster; the client stands out with a modern, local-first experience."
+        "title": "AI gastronomy guide — Manabí",
+        "summary": "Dishes, routes, and venues suggested by taste, context, and coastal culinary heritage.",
+        "need": "Personalized discovery without hand-curating every recommendation.",
+        "tech": "React Native or PWA, recommendation services, AI APIs, curated content DB.",
+        "stack": "React Native · Node.js · PostgreSQL · OpenAI API · PWA",
+        "outcome": "Visitors find a local plate faster; the brand stands out with a modern, regional voice.",
+        "imageAlt": "Regional gastronomy and plated food"
       },
       {
-        "title": "Professional landing page for a language school",
-        "summary": "High-conversion site with clear value, levels, modalities, and CTAs toward contact or enrollment.",
-        "need": "A credible web presence that reflects teaching quality; fast mobile loads and consistent messaging, optionally multilingual.",
-        "tech": "Next.js, SEO- and performance-oriented content, forms wired to CRM or email, responsive accessible layout.",
-        "outcome": "More qualified inquiries, fast loads, and a first impression aligned with the school's brand."
+        "title": "Language school landing",
+        "summary": "High-conversion site: levels, modalities, and CTAs toward contact or enrollment — fast on mobile.",
+        "need": "A credible web presence that matches teaching quality.",
+        "tech": "Next.js, SEO/performance content, CRM or email forms, accessible layout.",
+        "stack": "Next.js · TypeScript · Tailwind · SEO · forms",
+        "outcome": "More qualified inquiries and a first impression aligned with the school brand.",
+        "imageAlt": "Students in a language learning classroom"
       },
       {
-        "title": "Enrollment & portfolio management platform for an educational institution",
-        "summary": "Control of enrollments, agreements, account status, and academic-financial tracking in one environment.",
-        "need": "Unify student linkage and billing/plans without living on endless Excels and email chains.",
-        "tech": "Web app with roles (finance, registrar, leadership), reporting and export, change audit trails, backups, and granular permissions.",
-        "outcome": "Clearer portfolio visibility by program and cohort, fewer disputes from misaligned data, and faster month-end closes."
+        "title": "Enrollment, agreements & academic portfolio",
+        "summary": "Matriculas, contracts, account status, and academic-financial tracking in one console.",
+        "need": "Unify billing and student linkage without endless Excels.",
+        "tech": "Roles for finance, registrar, and leadership; reports, audit trail, granular permissions.",
+        "stack": "Next.js · NestJS · PostgreSQL · reporting · RBAC",
+        "outcome": "Clearer portfolio by program and cohort; faster month-end closes.",
+        "imageAlt": "Financial and enrollment documents for an institution"
       },
       {
-        "title": "Bulk WhatsApp messaging platform",
-        "summary": "Tool for campaigns and notifications to authorized lists, with templates, queues, and delivery traceability.",
-        "need": "Scale communication without breaking platform policies; track what was sent and avoid mass manual copy-paste errors.",
-        "tech": "Backend with queues (e.g. BullMQ), WhatsApp Business API integration, campaign console, logs and retries, infra ready for traffic spikes.",
-        "outcome": "Governed bulk sends, better visibility of message status, and ops less dependent on spreadsheets."
+        "title": "Governed bulk WhatsApp messaging",
+        "summary": "Campaigns and notices to authorized lists: templates, queues, and delivery traceability.",
+        "need": "Scale comms without breaking platform policy or copy-paste chaos.",
+        "tech": "Queues, WhatsApp Business API, campaign console, logs and retries.",
+        "stack": "NestJS · BullMQ · WhatsApp Business API · Redis · PostgreSQL",
+        "outcome": "Controlled mass sends and message-status visibility without spreadsheets.",
+        "imageAlt": "Team coordinating digital messaging campaigns"
+      },
+      {
+        "title": "Multi-store inventory & sales",
+        "summary": "Live stock per branch, inter-store transfers, e-invoicing, and regional management reports.",
+        "need": "One picture of inventory across cities; fewer count mismatches at close.",
+        "tech": "Next.js, Node, TypeScript, PostgreSQL, job queues, e-invoicing API.",
+        "stack": "Next.js · Node.js · TypeScript · PostgreSQL · BullMQ · e-invoicing API",
+        "outcome": "Unified stock visibility and quicker month-end across stores.",
+        "imageAlt": "Retail store floor and point of sale"
+      },
+      {
+        "title": "Same-day routing & proof of delivery",
+        "summary": "Zone assignment, map tracking, photo + e-signature proof, polygon-based pricing for last mile.",
+        "need": "On-time windows and fewer status disputes with customers.",
+        "tech": "React, FastAPI, PostGIS, Mapbox, background workers.",
+        "stack": "React · FastAPI · Python · PostGIS · Mapbox · Celery",
+        "outcome": "More deliveries in the promised window; fewer “where is my order?” fights.",
+        "imageAlt": "Last-mile delivery and logistics operations"
+      },
+      {
+        "title": "Company, consortium & multi-business ops",
+        "summary": "One environment for partners, sites, portfolio, inventory, approvals, and reporting — the back office of a group, not ten disconnected tools.",
+        "need": "See the whole operation: who decides, what moves, how the month closes — without living in a shared spreadsheet.",
+        "tech": "Web app with RBAC, approval flows, consolidated reports, APIs to invoicing and banks as needed.",
+        "stack": "Next.js · NestJS · PostgreSQL · RBAC · workflows · reporting",
+        "outcome": "One console for leadership and ops; fewer meetings about whose number is right.",
+        "imageAlt": "Offices and operations of a business group"
       }
     ]
   },
@@ -389,19 +485,21 @@
     "sendWhatsapp": "Send via WhatsApp",
     "sendEmail": "Send via email",
     "requiredHint": "Name and at least one channel (email or phone) help us reply properly.",
-    "greeting": "Hey — I'm BITFLOW's assistant. I can help with software, platforms, consulting, how we work, brands we use, and next steps. What do you need?",
+    "greeting": "Hey — I'm BITFLOW's assistant. I can help with custom software, AI, traceability, company and consortium ops, and next steps. What do you need?",
     "answers": {
       "philosophy": "BITFLOW is about **serious, transparent software**: honest delivery, maintainable code, no plagiarism or repackaged third-party work, and full clarity on scope and risk. Check [Why BITFLOW](#historia) for the story and promise.",
-      "services": "We focus on **software & digital platforms**: custom development, consulting, integrations, cloud, and ops automation. See [What we do](#servicios) for detail.",
-      "software": "We build custom web apps and backends, integrations, and ongoing evolution. Maintainable code and clear scope — more under [Services](#servicios).",
+      "services": "We build **software tailored to each operation**: AI, traceability, and management platforms for companies, consortia, and businesses of every kind. Detail in [What we do](#servicios).",
+      "software": "We build the system your business needs — not a generic package. Apps, backends, integrations, ongoing evolution. More under [Services](#servicios).",
+      "ai": "We put **AI in the real flow**: assistants, recommendations, and automation so the same team ships more. See [What we do](#servicios).",
+      "trace": "**Traceability** of origin, lots, and movements — auditable for buyers, the plant, and certifications. Also [Projects](#proyectos-bitflow) and [Services](#servicios).",
       "consulting": "Consulting covers architecture, priorities, and a roadmap you can actually ship and maintain — no inflated promises. More under [Services](#servicios).",
-      "platforms": "We design management and automation platforms to tidy ops: inventory, workflows, reporting, less manual work. See [Services](#servicios).",
+      "platforms": "**Company and consortium ops**: multi-site, partners, portfolio, inventory, and reporting — one console, not ten spreadsheets. See [Services](#servicios).",
       "integrations": "We connect existing systems (ERP, gateways, legacy) with modern APIs, queues, and clear contracts — without breaking what already pays the bills. Detail in [Services](#servicios).",
       "cloud": "We're **AWS and Google Cloud partners**: we design and run cloud workloads with solid security and cost practices. More under [Technology partners](#marcas-alianzas).",
       "blockchain": "We build with **blockchain & Web3**: Hyperledger Fabric, Ethereum/L2, IPFS, smart contracts, and wallet integration when the case calls for it (e.g. traceability). Also [Technology partners](#marcas-alianzas).",
       "partners": "[Technology partners](#marcas-alianzas) lists cloud, blockchain, software stacks, and quality/ops practices we use on real projects.",
       "successStories": "[Success stories](#casos-exitosos) highlights real work in education, retail, agri with ledger traceability, health, and logistics — each in a LatAm context.",
-      "projects": "[BITFLOW projects](#proyectos-bitflow) covers real products: overview, client need, tech, and outcome — shrimp traceability, education, sports, health, events, AI gastronomy, and more.",
+      "projects": "[BITFLOW projects](#proyectos-bitflow) is the live portfolio: shrimp traceability, education, sports timing, clinics, events, Manabí AI gastronomy, language-school sites, academic portfolio, WhatsApp, retail, last-mile, and **company/consortium ops** — each with stack and outcome.",
       "pricing": "Every quote depends on scope and integrations. The first scoping chat is free. Use the form here or go to [Contact](#contacto).",
       "location": "We work **remotely** with online meetings, aligned to your time zone. Need occasional onsite? We talk it through in the proposal.",
       "timing": "Timelines depend on deliverable size and integrations. [How we work](#proceso) covers discovery, proposal, and phased delivery.",
@@ -417,7 +515,7 @@
     }
   },
   "footer": {
-    "tagline": "Digital software and platforms with engineering judgment — clear and sustainable.",
+    "tagline": "Custom software, AI, and traceability — businesses that run tighter.",
     "rights": "All rights reserved.",
     "services": "Services",
     "company": "Company",

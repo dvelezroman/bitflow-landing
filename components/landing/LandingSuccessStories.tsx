@@ -10,9 +10,12 @@ function TechTags({ line, label }: { line: string; label: string }) {
     .map((s) => s.trim())
     .filter(Boolean)
   return (
-    <ul className="mt-3 flex flex-wrap gap-x-3 gap-y-1" aria-label={label}>
+    <ul className="mt-3 flex flex-wrap gap-1.5" aria-label={label}>
       {items.map((tech) => (
-        <li key={tech} className="text-xs font-medium text-slate-500">
+        <li
+          key={tech}
+          className="rounded-full bg-slate-100 px-2.5 py-1 text-[11px] font-semibold text-slate-700"
+        >
           {tech}
         </li>
       ))}
@@ -39,7 +42,7 @@ export function LandingSuccessStories() {
             const { image } = MEDIA.successStories.platforms[i]
             return (
               <article key={`p-${i}`} className="group flex flex-col">
-                <div className="overflow-hidden bg-slate-200">
+                <div className="media-frame">
                   <Image
                     src={image}
                     alt={t(`successStories.platforms.${i}.imageAlt`)}

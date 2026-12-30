@@ -113,8 +113,10 @@ export function LandingContact() {
                 >
                   <option value="">{t('contact.servicePlaceholder')}</option>
                   <option value="software">{t('contact.serviceSoftware')}</option>
-                  <option value="consulting">{t('contact.serviceConsulting')}</option>
+                  <option value="ai">{t('contact.serviceAi')}</option>
+                  <option value="trace">{t('contact.serviceTrace')}</option>
                   <option value="platforms">{t('contact.servicePlatforms')}</option>
+                  <option value="consulting">{t('contact.serviceConsulting')}</option>
                   <option value="integrations">{t('contact.serviceIntegrations')}</option>
                   <option value="other">{t('contact.serviceOther')}</option>
                 </select>

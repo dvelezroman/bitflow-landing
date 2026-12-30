@@ -13,7 +13,7 @@ export function LandingTestimonials() {
         <h2 className="section-title">{t('testimonials.title')}</h2>
         <p className="section-lead">{t('testimonials.subtitle')}</p>
 
-        <div className="mt-10 grid gap-8 sm:mt-12 md:grid-cols-3 md:gap-10">
+        <div className="mt-10 grid gap-8 sm:mt-12 md:grid-cols-2 lg:grid-cols-3 md:gap-10">
           {indices.map((i) => (
             <figure key={i} className="flex flex-col border-t border-slate-900 pt-6">
               <blockquote className="flex-1 text-base leading-relaxed text-slate-700">

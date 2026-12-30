@@ -13,10 +13,27 @@ const cards = [
     ),
   },
   {
-    key: 'consulting' as const,
-    media: MEDIA.services.consulting,
+    key: 'ai' as const,
+    media: MEDIA.services.ai,
     icon: (
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01" />
+      <path
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        strokeWidth={1.5}
+        d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.091zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456z"
+      />
+    ),
+  },
+  {
+    key: 'trace' as const,
+    media: MEDIA.services.trace,
+    icon: (
+      <path
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        strokeWidth={1.5}
+        d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244"
+      />
     ),
   },
   {
@@ -37,7 +54,7 @@ export function LandingServices() {
         <h2 className="section-title">{t('services.title')}</h2>
         <p className="section-lead">{t('services.subtitle')}</p>
 
-        <div className="mt-10 border border-slate-800 bg-slate-900 px-5 py-7 text-slate-100 sm:mt-12 sm:px-8 sm:py-9">
+        <div className="mt-10 rounded-2xl border border-slate-800 bg-slate-900 px-5 py-7 text-slate-100 sm:mt-12 sm:px-8 sm:py-9">
           <h3 className="font-display text-lg font-semibold tracking-tight text-white md:text-xl">
             {t('services.engineering.title')}
           </h3>
@@ -54,17 +71,17 @@ export function LandingServices() {
           </ul>
         </div>
 
-        <div className="mt-10 grid gap-8 sm:mt-14 md:grid-cols-3 md:gap-10">
+        <div className="mt-10 grid gap-8 sm:mt-14 md:grid-cols-2 lg:grid-cols-4 lg:gap-8">
           {cards.map((card) => (
             <article key={card.key} className="group flex flex-col">
-              <div className="overflow-hidden bg-slate-200">
+              <div className="media-frame">
                 <Image
                   src={card.media}
                   alt={t(`services.${card.key}.imageAlt`)}
                   width={800}
                   height={340}
-                  className="aspect-[16/10] w-full object-cover transition duration-500 group-hover:scale-[1.03] sm:aspect-[21/10]"
-                  sizes="(min-width: 768px) 33vw, 100vw"
+                  className="aspect-[16/10] w-full object-cover transition duration-500 group-hover:scale-[1.03]"
+                  sizes="(min-width: 1024px) 25vw, (min-width: 768px) 50vw, 100vw"
                 />
               </div>
               <div className="mt-5 flex items-start gap-3">

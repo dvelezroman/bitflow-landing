@@ -176,4 +176,8 @@ body {
   .field-input {
     @apply mt-2 min-h-[48px] w-full rounded-xl border border-slate-200 bg-white px-4 text-base text-slate-900 shadow-sm placeholder:text-slate-400 focus:border-teal-500 focus:outline-none focus:ring-2 focus:ring-teal-500/20 sm:mt-1.5 sm:text-sm;
   }
+
+  .media-frame {
+    @apply overflow-hidden rounded-2xl bg-slate-200 shadow-soft ring-1 ring-slate-200/80;
+  }
 }
