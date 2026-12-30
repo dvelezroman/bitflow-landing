@@ -1,7 +1,9 @@
 'use client'
 
 import Image from 'next/image'
+import Link from 'next/link'
 import { useI18n } from '@/lib/i18n'
+import { ROUTES } from '@/lib/site-routes'
 
 export function LandingFooter() {
   const { t } = useI18n()
@@ -25,24 +27,24 @@ export function LandingFooter() {
               <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">{t('footer.services')}</p>
               <ul className="mt-4 space-y-2.5 text-sm">
                 <li>
-                  <a href="#servicios" className="text-slate-600 transition hover:text-slate-900">
+                  <Link href={ROUTES.services} className="text-slate-600 transition hover:text-slate-900">
                     {t('footer.links.services')}
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="#trabajo" className="text-slate-600 transition hover:text-slate-900">
+                  <Link href={ROUTES.projects} className="text-slate-600 transition hover:text-slate-900">
                     {t('nav.work')}
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="#proceso" className="text-slate-600 transition hover:text-slate-900">
+                  <Link href={ROUTES.process} className="text-slate-600 transition hover:text-slate-900">
                     {t('footer.links.process')}
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="#historia" className="text-slate-600 transition hover:text-slate-900">
+                  <Link href={`${ROUTES.about}#historia`} className="text-slate-600 transition hover:text-slate-900">
                     {t('footer.links.story')}
-                  </a>
+                  </Link>
                 </li>
               </ul>
             </div>
@@ -50,19 +52,29 @@ export function LandingFooter() {
               <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">{t('footer.company')}</p>
               <ul className="mt-4 space-y-2.5 text-sm">
                 <li>
-                  <a href="#nosotros" className="text-slate-600 transition hover:text-slate-900">
+                  <Link href={ROUTES.about} className="text-slate-600 transition hover:text-slate-900">
                     {t('footer.links.about')}
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="#faq" className="text-slate-600 transition hover:text-slate-900">
+                  <Link href={ROUTES.clients} className="text-slate-600 transition hover:text-slate-900">
+                    {t('footer.links.testimonials')}
+                  </Link>
+                </li>
+                <li>
+                  <Link href={ROUTES.cases} className="text-slate-600 transition hover:text-slate-900">
+                    {t('footer.links.successStories')}
+                  </Link>
+                </li>
+                <li>
+                  <Link href={ROUTES.faq} className="text-slate-600 transition hover:text-slate-900">
                     {t('nav.faq')}
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="#contacto" className="text-slate-600 transition hover:text-slate-900">
+                  <Link href={ROUTES.contact} className="text-slate-600 transition hover:text-slate-900">
                     {t('footer.links.contact')}
-                  </a>
+                  </Link>
                 </li>
               </ul>
             </div>

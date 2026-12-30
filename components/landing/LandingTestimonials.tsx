@@ -1,14 +1,22 @@
 'use client'
 
+import Link from 'next/link'
 import { useI18n } from '@/lib/i18n'
 import { TESTIMONIAL_COUNT } from '@/content/media'
+import { ROUTES } from '@/lib/site-routes'
 
-export function LandingTestimonials() {
+type Props = {
+  limit?: number
+}
+
+export function LandingTestimonials({ limit }: Props) {
   const { t } = useI18n()
-  const indices = Array.from({ length: TESTIMONIAL_COUNT }, (_, i) => i)
+  const count = limit ? Math.min(limit, TESTIMONIAL_COUNT) : TESTIMONIAL_COUNT
+  const indices = Array.from({ length: count }, (_, i) => i)
+  const showMore = limit !== undefined && limit < TESTIMONIAL_COUNT
 
   return (
-    <section id="testimonios" className="section-pad bg-white/70">
+    <section id="testimonios" className="section-pad scroll-mt-24 bg-white/70 md:scroll-mt-28">
       <div className="section-inner">
         <h2 className="section-title">{t('testimonials.title')}</h2>
         <p className="section-lead">{t('testimonials.subtitle')}</p>
@@ -31,6 +39,14 @@ export function LandingTestimonials() {
             </figure>
           ))}
         </div>
+
+        {showMore ? (
+          <div className="mt-10 text-center">
+            <Link href={ROUTES.clients} className="btn-secondary inline-flex">
+              {t('testimonials.moreCta')}
+            </Link>
+          </div>
+        ) : null}
       </div>
     </section>
   )

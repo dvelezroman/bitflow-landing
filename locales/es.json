@@ -29,6 +29,54 @@
       { "value": "Empresas y consorcios", "label": "Productos de gestión de punta a punta" }
     ]
   },
+  "servicesTeaser": {
+    "title": "Qué hacemos",
+    "lead": "Software a medida, IA, trazabilidad y gestión — lo esencial. El detalle, stacks y enfoque de ingeniería en la página de servicios.",
+    "cta": "Ver servicios completos"
+  },
+  "explore": {
+    "title": "Más información",
+    "subtitle": "Cada tema en su propia página — sin scroll infinito.",
+    "linkLabel": "Abrir",
+    "items": {
+      "services": { "title": "Servicios", "desc": "Pilares, ingeniería y tarjetas con imágenes." },
+      "projects": { "title": "Proyectos", "desc": "Portafolio completo con filtros, stack y resultados." },
+      "cases": { "title": "Casos y alianzas", "desc": "Entregas por sector y marcas con las que trabajamos." },
+      "about": { "title": "Nosotros", "desc": "Historia, promesa y equipo." },
+      "process": { "title": "Cómo trabajamos", "desc": "Flujo del proyecto y etapas." },
+      "faq": { "title": "FAQ", "desc": "Cotización, soporte, propiedad del código." }
+    }
+  },
+  "subpages": {
+    "services": {
+      "title": "Servicios",
+      "lead": "Software a la medida de cada necesidad: desde el primer alcance hasta el soporte evolutivo."
+    },
+    "projects": {
+      "title": "Proyectos en producción",
+      "lead": "Productos reales con stack, sector y resultado — filtra por industria."
+    },
+    "cases": {
+      "title": "Casos exitosos y alianzas",
+      "lead": "Entregas recientes y tecnologías con las que operamos en la nube, IA y blockchain."
+    },
+    "about": {
+      "title": "Sobre BITFLOW",
+      "lead": "Por qué existimos, qué prometemos y quién lidera el equipo."
+    },
+    "process": {
+      "title": "Cómo trabajamos",
+      "lead": "Un solo método: entender, proponer e implementar sin vueltas."
+    },
+    "clients": {
+      "title": "Lo que dicen los clientes",
+      "lead": "CEO y fundadores con los que hemos construido en producción."
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "lead": "Respuestas directas antes de la primera reunión."
+    }
+  },
   "story": {
     "eyebrow": "Nuestra historia",
     "title": "Nacimos hartos del mismo guion: promesas grandes y entregas que se caen.",
@@ -208,6 +256,7 @@
   "testimonials": {
     "title": "Lo que dicen los clientes",
     "subtitle": "Feedback real de quienes ya trabajaron con nosotros.",
+    "moreCta": "Ver todos los testimonios",
     "items": [
       {
         "quote": "Necesitábamos un partner que construyera a la medida, no un paquete genérico. Entregas por hitos, código que nuestro equipo sí puede mantener.",
@@ -328,6 +377,9 @@
   "projects": {
     "title": "Trabajo en producción",
     "subtitle": "Cada producto salió con stack real, operador real y un resultado medible — filtra por sector.",
+    "teaserTitle": "Proyectos destacados",
+    "teaserSubtitle": "Tres ejemplos del portafolio. El resto, con filtros y tecnologías, en la página de proyectos.",
+    "teaserCta": "Ver portafolio completo",
     "filterAll": "Todos",
     "filterAria": "Filtrar proyectos por sector",
     "sectors": {

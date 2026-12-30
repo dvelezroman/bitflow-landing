@@ -29,6 +29,54 @@
       { "value": "Companies & consortia", "label": "End-to-end management products" }
     ]
   },
+  "servicesTeaser": {
+    "title": "What we do",
+    "lead": "Custom software, AI, traceability, and ops platforms — the essentials. Full engineering detail lives on the services page.",
+    "cta": "See full services"
+  },
+  "explore": {
+    "title": "Dig deeper",
+    "subtitle": "Each topic on its own page — no endless scroll.",
+    "linkLabel": "Open",
+    "items": {
+      "services": { "title": "Services", "desc": "Pillars, engineering principles, and image cards." },
+      "projects": { "title": "Projects", "desc": "Full portfolio with filters, stacks, and outcomes." },
+      "cases": { "title": "Cases & partners", "desc": "Sector stories and technology alliances." },
+      "about": { "title": "About", "desc": "Story, promise, and team." },
+      "process": { "title": "How we work", "desc": "Project flow and delivery stages." },
+      "faq": { "title": "FAQ", "desc": "Quotes, support, and code ownership." }
+    }
+  },
+  "subpages": {
+    "services": {
+      "title": "Services",
+      "lead": "Software tailored to each need — from first scope through evolutionary support."
+    },
+    "projects": {
+      "title": "Work in production",
+      "lead": "Real products with stack, sector, and measurable outcomes — filter by industry."
+    },
+    "cases": {
+      "title": "Success stories & alliances",
+      "lead": "Recent deliveries and the cloud, AI, and blockchain stack we operate."
+    },
+    "about": {
+      "title": "About BITFLOW",
+      "lead": "Why we exist, what we promise, and who leads the team."
+    },
+    "process": {
+      "title": "How we work",
+      "lead": "One method: understand, propose, and ship without the runaround."
+    },
+    "clients": {
+      "title": "What clients say",
+      "lead": "CEOs and founders we've shipped with in production."
+    },
+    "faq": {
+      "title": "FAQ",
+      "lead": "Straight answers before the first call."
+    }
+  },
   "story": {
     "eyebrow": "Our story",
     "title": "We got tired of the same script: big promises, deliveries that fall apart.",
@@ -208,6 +256,7 @@
   "testimonials": {
     "title": "What clients say",
     "subtitle": "Straight feedback from teams who've worked with us.",
+    "moreCta": "See all testimonials",
     "items": [
       {
         "quote": "We needed a partner that would build to fit — not a generic package. Milestone deliveries, and code our team can actually maintain.",
@@ -328,6 +377,9 @@
   "projects": {
     "title": "Work in production",
     "subtitle": "Every product below shipped with a real stack, a real operator, and a result you can measure — filter by sector.",
+    "teaserTitle": "Featured projects",
+    "teaserSubtitle": "Three examples from the portfolio. Filters and full stacks on the projects page.",
+    "teaserCta": "See full portfolio",
     "filterAll": "All",
     "filterAria": "Filter projects by sector",
     "sectors": {

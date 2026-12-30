@@ -1,59 +1,43 @@
 'use client'
 
 import Image from 'next/image'
+import Link from 'next/link'
+import { usePathname } from 'next/navigation'
 import { useEffect, useState } from 'react'
 import { useI18n } from '@/lib/i18n'
+import { ROUTES, isHomePath } from '@/lib/site-routes'
 
 const PRIMARY_LINKS = [
-  { href: '#servicios', key: 'nav.services' },
-  { href: '#trabajo', key: 'nav.work' },
-  { href: '#proceso', key: 'nav.process' },
-  { href: '#nosotros', key: 'nav.about' },
-  { href: '#contacto', key: 'nav.contact' },
+  { href: ROUTES.services, key: 'nav.services' },
+  { href: ROUTES.projects, key: 'nav.work' },
+  { href: ROUTES.process, key: 'nav.process' },
+  { href: ROUTES.about, key: 'nav.about' },
+  { href: ROUTES.contact, key: 'nav.contact' },
 ] as const
 
 const SECONDARY_LINKS = [
-  { href: '#historia', key: 'nav.story' },
-  { href: '#faq', key: 'nav.faq' },
+  { href: `${ROUTES.about}#historia`, key: 'nav.story' },
+  { href: ROUTES.faq, key: 'nav.faq' },
 ] as const
+
+function normalizePath(path: string) {
+  if (path === '/' || path === '') return '/'
+  return path.endsWith('/') ? path : `${path}/`
+}
 
 export function LandingHeader() {
   const { t, language, setLanguage } = useI18n()
+  const pathname = usePathname()
   const [menuOpen, setMenuOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
-  const [activeHref, setActiveHref] = useState('')
   const closeMenu = () => setMenuOpen(false)
-  const solid = scrolled || menuOpen
+  const solid = scrolled || menuOpen || !isHomePath(pathname)
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 48)
     onScroll()
     window.addEventListener('scroll', onScroll, { passive: true })
     return () => window.removeEventListener('scroll', onScroll)
-  }, [])
-
-  useEffect(() => {
-    const ids = [...PRIMARY_LINKS, ...SECONDARY_LINKS].map((l) => l.href.slice(1))
-    const nodes = ids
-      .map((id) => document.getElementById(id))
-      .filter((el): el is HTMLElement => Boolean(el))
-
-    if (!nodes.length) return
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((e) => e.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)
-        if (visible[0]?.target?.id) {
-          setActiveHref(`#${visible[0].target.id}`)
-        }
-      },
-      { rootMargin: '-20% 0px -55% 0px', threshold: [0.1, 0.25, 0.5] },
-    )
-
-    nodes.forEach((n) => observer.observe(n))
-    return () => observer.disconnect()
   }, [])
 
   useEffect(() => {
@@ -69,8 +53,17 @@ export function LandingHeader() {
     }
   }, [menuOpen])
 
+  const isActive = (href: string) => {
+    if (href.includes('#')) {
+      const [path] = href.split('#')
+      return normalizePath(pathname) === normalizePath(path || '/')
+    }
+    if (href === ROUTES.contact) return isHomePath(pathname)
+    return normalizePath(pathname) === normalizePath(href)
+  }
+
   const linkClass = (href: string) => {
-    const active = activeHref === href
+    const active = isActive(href)
     if (!solid) {
       return `rounded-lg px-2.5 py-2 text-sm font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 ${
         active ? 'bg-white text-slate-900' : 'text-white/85 hover:bg-white/10 hover:text-white'
@@ -80,6 +73,12 @@ export function LandingHeader() {
       active ? 'bg-slate-900 text-white' : 'text-slate-600 hover:bg-slate-100/90 hover:text-slate-900'
     }`
   }
+
+  const NavLink = ({ href, label }: { href: string; label: string }) => (
+    <Link href={href} className={linkClass(href)} onClick={closeMenu}>
+      {label}
+    </Link>
+  )
 
   const LangBtn = ({ lang, label }: { lang: 'es' | 'en'; label: string }) => (
     <button
@@ -109,7 +108,7 @@ export function LandingHeader() {
       }`}
     >
       <div className="mx-auto flex min-h-[3.25rem] max-w-6xl items-center justify-between gap-3 px-4 py-2 sm:min-h-16 sm:px-6 sm:py-0">
-        <a href="#" className="flex shrink-0 items-center gap-2" onClick={closeMenu}>
+        <Link href={ROUTES.home} className="flex shrink-0 items-center gap-2" onClick={closeMenu}>
           <Image
             src="/images/company-logos-bitflow/logo-1.png"
             alt="BITFLOW"
@@ -118,13 +117,11 @@ export function LandingHeader() {
             priority
             className={`h-8 w-auto transition md:h-9 ${solid ? '' : 'brightness-0 invert'}`}
           />
-        </a>
+        </Link>
 
         <nav className="hidden items-center gap-1 lg:flex" aria-label="Principal">
           {PRIMARY_LINKS.map(({ href, key }) => (
-            <a key={href} href={href} className={linkClass(href)}>
-              {t(key)}
-            </a>
+            <NavLink key={href} href={href} label={t(key)} />
           ))}
         </nav>
 
@@ -139,8 +136,8 @@ export function LandingHeader() {
             <LangBtn lang="es" label="ES" />
             <LangBtn lang="en" label="EN" />
           </div>
-          <a
-            href="#contacto"
+          <Link
+            href={ROUTES.contact}
             className={`hidden min-w-[10.5rem] md:inline-flex ${
               solid
                 ? 'btn-primary'
@@ -148,7 +145,7 @@ export function LandingHeader() {
             }`}
           >
             {t('nav.cta')}
-          </a>
+          </Link>
           <button
             type="button"
             className={`inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl transition active:scale-[0.98] lg:hidden ${
@@ -191,32 +188,32 @@ export function LandingHeader() {
               aria-label="Móvil"
             >
               {PRIMARY_LINKS.map(({ href, key }) => (
-                <a
+                <Link
                   key={href}
                   href={href}
                   className={`rounded-xl px-3 py-3.5 text-base font-medium ${
-                    activeHref === href ? 'bg-slate-900 text-white' : 'text-slate-800 hover:bg-slate-50'
+                    isActive(href) ? 'bg-slate-900 text-white' : 'text-slate-800 hover:bg-slate-50'
                   }`}
                   onClick={closeMenu}
                 >
                   {t(key)}
-                </a>
+                </Link>
               ))}
               <div className="my-2 border-t border-slate-100 pt-2">
                 {SECONDARY_LINKS.map(({ href, key }) => (
-                  <a
+                  <Link
                     key={href}
                     href={href}
                     className="block rounded-xl px-3 py-3 text-sm font-medium text-slate-600 hover:bg-slate-50 hover:text-slate-900"
                     onClick={closeMenu}
                   >
                     {t(key)}
-                  </a>
+                  </Link>
                 ))}
               </div>
-              <a href="#contacto" className="btn-primary mt-1 w-full" onClick={closeMenu}>
+              <Link href={ROUTES.contact} className="btn-primary mt-1 w-full" onClick={closeMenu}>
                 {t('nav.cta')}
-              </a>
+              </Link>
             </nav>
           </div>
         </>
